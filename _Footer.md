@@ -1,6 +1,6 @@
 wiki　項目もくじ
 
-[モードチェンジついて](https://github.com/Melnus/SSP-Tsugune/wiki/Mode-Change)
+[モードチェンジについて](https://github.com/Melnus/SSP-Tsugune/wiki/Mode-Change)
 
 [遊び方](https://github.com/Melnus/SSP-Tsugune/wiki/How-to-Play)
 
